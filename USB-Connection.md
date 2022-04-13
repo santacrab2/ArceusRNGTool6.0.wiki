@@ -1,4 +1,4 @@
-****How to use USB mode****
+****How to use USB mode
 - Download the "hybrid" USB-Botbase. This "hybrid" version comes with a config file which is set to "wifi" by default. Just change it to "USB".
 - Download and use Zadig to install the libusbK driver for your Switch.
 - Download and install libusb filters.
