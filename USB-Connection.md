@@ -1,7 +1,7 @@
 ****How to use USB mode****
 - Download the "hybrid" USB-Botbase. This "hybrid" version comes with a config file which is set to "wifi" by default. Just change it to "USB".
-- Download and use Zadig to install the libusbK driver for your Switch.
-- Download and install libusb filters.
+- Download and use [Zadig](http://www.unitrunker.com/zadig.html) to install the libusbK driver for your Switch.
+- Download and install the [libusb filters](http://www.mediafire.com/file/wdx5lu4c37sm1cv/libusb-win32-devel-filter-1.2.6.0.exe/file).
 - Copy the contents of the extracted USB-Botbase folder to the root of your SD card.
 - Reboot to payload, boot back into Atmosphere. After a short while, the right JoyCon should blink blue. Once it does, connect your Switch via a USB cable to your computer. If there's no blinking light, go back to step #4.
 - Open Zadig, click on "Options" -> "List all devices".
