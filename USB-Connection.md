@@ -1,4 +1,4 @@
-****How to use USB mode
+****How to use USB mode****
 - Download the "hybrid" USB-Botbase. This "hybrid" version comes with a config file which is set to "wifi" by default. Just change it to "USB".
 - Download and use Zadig to install the libusbK driver for your Switch.
 - Download and install libusb filters.
@@ -12,3 +12,4 @@
 
 ![](https://camo.githubusercontent.com/1737b56cfea86bbd2dbb4b448aa6178ded94b7b98fc78bb1a173e96bf52c7741/68747470733a2f2f692e696d6775722e636f6d2f415762347462512e706e67)
 
+- Start the ArceusRNGTool exe, change the drop down menu to USB and type your port number(without the leading zeroes) into the IP box and press connect.
