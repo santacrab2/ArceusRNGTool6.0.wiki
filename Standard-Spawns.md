@@ -7,6 +7,7 @@
 * Use your preferred advancing method to get your shiny(typically catch/sleep)<br>
 <br>
 **Inject** <br>
+
 * Set your group id and seed to inject which will be automatically filled after using calculate
 * press inject, catch your shiny.
 
