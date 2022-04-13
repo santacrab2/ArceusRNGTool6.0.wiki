@@ -4,8 +4,8 @@
 * Click Check near and it will let you know if there are any shinies within the max advances you set at every single spawner at the map, this can take a few seconds. Calculate:
 * Set all of the setings, including the species you are looking for and your shiny rolls
 * Press Calculate and it will tell you how many advances required for a Shiny of the pokemon you are looking for.<br>
-* Use your preferred advancing method to get your shiny(typically catch/sleep)<br>
-**Inject** <br>
+* Use your preferred advancing method to get your shiny(typically catch/sleep)<br> <br>
+**Injection:** <br>
 
 * Set your group id and seed to inject which will be automatically filled after using calculate
 * press inject, catch your shiny.
