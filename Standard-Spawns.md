@@ -5,8 +5,7 @@
 * Set all of the setings, including the species you are looking for and your shiny rolls
 * Press Calculate and it will tell you how many advances required for a Shiny of the pokemon you are looking for.<br>
 * Use your preferred advancing method to get your shiny(typically catch/sleep)<br>
-<br>
-****Inject**** <br>
+**Inject** <br>
 
 * Set your group id and seed to inject which will be automatically filled after using calculate
 * press inject, catch your shiny.
