@@ -4,8 +4,8 @@ This Tool is a compilation of current RNG scripts into a user friendly GUI. Than
 
 CFW sections requirements:
 - CFW Switch with latest atmosphere installed
-- [Sysbot-base](https://github.com/olliz0r/sys-botbase/releases/tag/v2.2)<\n>
-or
+- [Sysbot-base](https://github.com/olliz0r/sys-botbase/releases/tag/v2.2)<br>
+or<br>
 - [USB-Sysbot-base](https://github.com/Koi-3088/USB-Botbase/releases/tag/v2.2-usb)
 
 
